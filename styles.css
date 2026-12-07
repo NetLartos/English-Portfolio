@@ -133,14 +133,15 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .certifications li span { color:var(--slate); font-size:10px; }
 .certifications li strong { font:400 15px Georgia,serif; }
 
-.contact { min-height:560px; position:relative; overflow:hidden; background:var(--blue); color:white; }
+.contact { min-height: 620px; position:relative; overflow:hidden; background:var(--blue); color:white; }
 .contact-grid { opacity:.13; }
 .contact-inner { position:relative; z-index:2; }
-.contact-inner h2 { margin:0 0 42px; font:400 clamp(58px,7vw,96px)/.88 Georgia,serif; letter-spacing:-.055em; }
-.contact-links { max-width:780px; border-top:1px solid rgba(255,255,255,.35); }
-.contact-links a { height:72px; display:grid; grid-template-columns:130px 1fr 30px; align-items:center; border-bottom:1px solid rgba(255,255,255,.35); text-decoration:none; }
-.contact-links a span { font-size:9px; text-transform:uppercase; letter-spacing:.14em; color:var(--cyan); }
-.contact-links a strong { font:400 17px Georgia,serif; }
+.contact-inner h2 { margin:0 0 36px; font:400 clamp(58px,7vw,96px)/.88 Georgia,serif; letter-spacing:-.055em; }
+.contact-links { max-width: 820px; border-top:1px solid rgba(255,255,255,.35); }
+.contact-links a { height: 68px; display:grid; grid-template-columns: 100px minmax(0, 1fr) 20px; align-items:center; border-bottom:1px solid rgba(255,255,255,.35); text-decoration:none; transition: background .2s ease, padding .2s ease; }
+.contact-links a:hover { background: rgba(255, 255, 255, .08); padding-left: 14px; }
+.contact-links a span { font-size:9px; text-transform:uppercase; letter-spacing:.14em; color:var(--cyan); font-weight: 700; }
+.contact-links a strong { font:400 17px Georgia,serif; letter-spacing: .01em; }
 .contact-links a b { text-align:right; font-size:18px; transition:.2s; }
 .contact-links a:hover b { transform:translate(4px,-4px); }
 
