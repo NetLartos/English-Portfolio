@@ -47,3 +47,11 @@ Before publishing, replace `assets/cv.pdf` with an updated PDF if the CV changes
 Upload all files and the `assets` folder to the same directory on any static host, such as GitHub Pages, Netlify, or an ordinary web server. For example, GitHub Pages can serve this project directly from the repository root or a `/docs` folder.
 
 No build step or package installation is required. Ensure `assets/cv.pdf` remains in the `assets` directory and that the host preserves PDF file downloads.
+
+## Live website
+
+The portfolio is published at:
+
+**https://netlartos.github.io/English-Portfolio/**
+
+Every push to the `main` branch automatically redeploys it through the GitHub Actions workflow in `.github/workflows/deploy.yml`.
